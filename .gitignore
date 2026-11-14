@@ -3,3 +3,7 @@
 __pycache__
 .anvil-data
 /.anvil/
+.opencode/
+agents.md
+opencode.json
+graphify-out/
