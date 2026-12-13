@@ -3,10 +3,7 @@ unique_ids:
     docs/.gitkeep: '1792154948126910955293205.0621'
     docs/app3/pilot-doc.txt: '17921549743957344944876.190973'
     theme.css: YIXBKAABSA5JU6WT72747BUZ6ZKOK757
-  forms:
-    Form1: EFZT7IZM56S4PM33NWSFIWHOWFR542TC
-    Layouts.BaseLayout: A5NVULVI33GTA3RUGZ2D366F452UJILM
-  modules:
-    Layouts: QMQVSF4BUSQT7XJUD2ITGN3U3ZR5WYTL
+  forms: {}
+  modules: {}
   scripts: {}
   server_modules: {}
